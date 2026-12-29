@@ -17,6 +17,7 @@ I'm Zachary Odhiambo, an ML engineer and builder in Kenya. I'm strongest in **co
 <li><b>Evaluation:</b> <a href="https://github.com/Zach-Tedd/mle-bugbench">mle-bugbench</a> tests whether coding assistants catch data leakage. 6 tasks, 48 graded runs, 68 tests in CI.</li>
 <li><b>Vision on the edge:</b> DOUSE detects fire from optical and thermal images on a Raspberry Pi 4. Precision went from 85.4% to 92.3%. <a href="https://ieeexplore.ieee.org/document/11289100">IEEE PowerAfrica 2025</a>, first author.</li>
 <li><b>Vision-language pipelines:</b> <a href="https://github.com/Zach-Tedd/dischem-product-enrichment">Dis-Chem product enrichment</a> on Zindi, with a small open model on a free GPU. 0.633 rule-compliant, public rank 169 of 531.</li>
+<li><b>LLM services:</b> <a href="https://github.com/Zach-Tedd/buddy-backend">Buddy</a> starts speaking while the answer is still being written, switches model if one fails, and gives hints before answers.</li>
 <li><b>Audio:</b> <a href="https://github.com/Zach-Tedd/keyword-spotting-system">keyword spotting</a>, 89.8% on ten commands after 80 logged experiments.</li>
 <li><b>Data quality:</b> 10,000+ images annotated and checked as a research intern at DSAIL. I now mentor junior interns.</li>
 <li>AMD ROCm Certified Associate. Best Performer at DeKUT, PhysioNet Challenge 2025. Paper reviewer, IEEE SIME 2026.</li>
@@ -28,9 +29,11 @@ I'm Zachary Odhiambo, an ML engineer and builder in Kenya. I'm strongest in **co
 <summary><b>I need training, or a makerspace</b></summary>
 <ul>
 <li>260+ people trained in IoT, ML, computer vision and hardware: children, students, university lecturers and CEOs.</li>
-<li>Led a HUBiquitous training cohort (WAZIUP, EU Horizon 2020), and introduced a fee-based model so it could keep running.</li>
+<li>Certified STEM educator through IEEE TryEngineering, mostly robotics for K–10. I also review its STEM grant applications.</li>
+<li>Led a HUBiquitous training cohort (WAZIUP, EU Horizon 2020), wrote a new curriculum, and introduced a fee-based model so it could keep running.</li>
+<li>Trained the lead teacher who set up a polytechnic’s robotics club, and helped university lecturers build IoT skills.</li>
 <li>Set up and run the makerspace at Mt Kenya Innovation Hub: 3D printing, CAD, robotics, electronics and IoT.</li>
-<li><a href="https://zach-tedd.github.io/#training">Training</a> · <a href="https://zach-tedd.github.io/#makerspace-forzion">Makerspace and ForZion</a> · <a href="https://zach-tedd.github.io/cv/Zachary_Odhiambo_CV_Training_Consulting.pdf"><b>Training and consulting CV (PDF)</b></a></li>
+<li><a href="https://zach-tedd.github.io/#training">Training</a> · <a href="https://zach-tedd.github.io/#reviewer-educator">Reviewer and educator</a> · <a href="https://zach-tedd.github.io/#makerspace-forzion">Makerspace and ForZion</a> · <a href="https://zach-tedd.github.io/cv/Zachary_Odhiambo_CV_Training_Consulting.pdf"><b>Training and consulting CV (PDF)</b></a></li>
 </ul>
 </details>
 
@@ -40,6 +43,7 @@ I'm Zachary Odhiambo, an ML engineer and builder in Kenya. I'm strongest in **co
 <li>DanChurchAid PINCA-Y: trained 26 enterprises, and helped 11 green enterprises around Nakuru get found online, starting from almost nothing.</li>
 <li>Nexpro Business Solutions: company website, a WhatsApp and Telegram chatbot, ERPNext and Power BI dashboards.</li>
 <li>Juniper Green Gardens: audited the resort on Google, Booking.com, Trustpilot and Airbnb. They put the strategy into practice.</li>
+<li>ForZion Technologies, my own business, equips schools, hubs and growing organisations.</li>
 <li><a href="https://zach-tedd.github.io/#going-digital">Going digital</a> · <a href="https://zach-tedd.github.io/#nexpro">Business systems</a></li>
 </ul>
 </details>
@@ -58,11 +62,14 @@ I'm Zachary Odhiambo, an ML engineer and builder in Kenya. I'm strongest in **co
 <p align="center">
 <a href="https://zach-tedd.github.io/#buddy"><img src="assets/buddy.webp" width="32%" alt="Buddy, a voice-first learning companion"></a>
 <a href="https://zach-tedd.github.io/#mle-bugbench"><img src="assets/mle-bugbench.webp" width="32%" alt="mle-bugbench, a benchmark of data-leakage bugs"></a>
+<a href="https://zach-tedd.github.io/#dischem"><img src="assets/dischem.webp" width="32%" alt="Dis-Chem product data, filling in 1,157 product records"></a>
 <a href="https://zach-tedd.github.io/#douse"><img src="assets/douse.webp" width="32%" alt="DOUSE, fire detection and suppression"></a>
 <a href="https://zach-tedd.github.io/#dsail"><img src="assets/dsail.webp" width="32%" alt="DSAIL research"></a>
-<a href="https://zach-tedd.github.io/#keyword-spotting"><img src="assets/keyword-spotting.webp" width="32%" alt="Keyword spotting"></a>
+<a href="https://zach-tedd.github.io/#mzuriair"><img src="assets/mzuriair.webp" width="32%" alt="MzuriAIR, the backend design for an air-quality and health watch"></a>
 <a href="https://zach-tedd.github.io/#zach-os"><img src="assets/zach-os.webp" width="32%" alt="Zach OS, an offline day planner"></a>
+<a href="https://zach-tedd.github.io/#keyword-spotting"><img src="assets/keyword-spotting.webp" width="32%" alt="Keyword spotting"></a>
 <a href="https://zach-tedd.github.io/#makerspace-forzion"><img src="assets/makerspace-forzion.webp" width="32%" alt="Makerspace and ForZion"></a>
+<a href="https://zach-tedd.github.io/#reviewer-educator"><img src="assets/reviewer-educator.webp" width="32%" alt="Reviewer and STEM educator with IEEE"></a>
 <a href="https://zach-tedd.github.io/#going-digital"><img src="assets/going-digital.webp" width="32%" alt="Going digital"></a>
 <a href="https://zach-tedd.github.io/#ecoguard"><img src="assets/ecoguard.webp" width="32%" alt="EcoGuard, a node that listens for illegal activity in forests"></a>
 </p>
